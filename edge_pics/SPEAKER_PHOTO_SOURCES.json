@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Jianchao (John) Yang",
+    "slug": "jianchao_yang",
+    "file": "jianchao_yang.jpg",
+    "url": null,
+    "source": "User-supplied J2A 2027 headshot",
+    "status": "User-supplied portrait; bundled locally"
+  },
+  {
+    "name": "Luis Cobo",
+    "slug": "luis_cobo",
+    "file": "luis_cobo.jpg",
+    "url": null,
+    "source": "User-supplied portrait for J2A 2027",
+    "status": "User-supplied portrait; bundled locally"
+  },
+  {
+    "name": "Yue Cao",
+    "slug": "yue_cao",
+    "file": "yue_cao.jpg",
+    "url": "https://yue-cao.me/assets/media/WechatIMG57.jpeg",
+    "source": "https://yue-cao.me/",
+    "status": "speaker personal homepage image"
+  },
+  {
+    "name": "Jian Ren",
+    "slug": "jian_ren",
+    "file": "jian_ren.jpg",
+    "url": "https://snap-research.github.io/representations-for-creativity/figures/jian.png",
+    "source": "https://snap-research.github.io/representations-for-creativity/",
+    "status": "Snap Research CVPR 2021 tutorial image"
+  },
+  {
+    "name": "Jimei Yang",
+    "slug": "jimei_yang",
+    "file": "jimei.jpg",
+    "url": null,
+    "source": "https://cvpr26-j2a.github.io/",
+    "status": "already bundled locally from J2A 2026"
+  },
+  {
+    "name": "Connie (Qin) He",
+    "slug": "connie_he",
+    "file": "connie_he.jpg",
+    "url": "https://d13jj08vfqimqg.cloudfront.net/uploads/image/gallery_image/29888/Connie.png",
+    "source": "https://tribecafilm-production.herokuapp.com/films/dear-upstairs-neighbors-exploring-artist-driven-ai-assisted-expressionistic-animation-2026",
+    "status": "Tribeca film festival portrait"
+  },
+  {
+    "name": "Maha Elbayad",
+    "slug": "maha_elbayad",
+    "file": "maha_elbayad.jpg",
+    "url": "https://elbayadm.github.io/assets/img/profile_pic.jpg",
+    "source": "https://elbayadm.github.io/",
+    "status": "speaker personal homepage image"
+  },
+  {
+    "name": "Ryan Li (Ryan Lee)",
+    "slug": "ryan_li",
+    "file": null,
+    "url": null,
+    "source": null,
+    "status": "awaiting identity-verified portrait; placeholder retained"
+  }
+]
