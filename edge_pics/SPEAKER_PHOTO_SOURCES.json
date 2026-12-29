@@ -56,11 +56,11 @@
     "status": "speaker personal homepage image"
   },
   {
-    "name": "Ryan Li (Ryan Lee)",
-    "slug": "ryan_li",
-    "file": null,
+    "name": "Ryan Lee",
+    "slug": "ryan_lee",
+    "file": "ryan_lee.jpg",
     "url": null,
-    "source": null,
-    "status": "awaiting identity-verified portrait; placeholder retained"
+    "source": "Organizer-provided photo",
+    "status": "User-provided local portrait"
   }
 ]
