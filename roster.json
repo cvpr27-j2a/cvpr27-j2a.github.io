@@ -1,0 +1,112 @@
+{
+  "speakers": [
+    {
+      "name": "Diego Rivas",
+      "aff": "Google DeepMind",
+      "url": "https://www.linkedin.com/in/drivasco/",
+      "img": "edge_pics/placeholder_diego_rivas.svg",
+      "status": "",
+      "is_placeholder": true
+    },
+    {
+      "name": "Yilun Du",
+      "aff": "Harvard University",
+      "url": "https://yilundu.github.io/",
+      "img": "https://genbot-workshop.github.io/gfx/speakers/yilun_du.png",
+      "status": "",
+      "is_placeholder": false
+    },
+    {
+      "name": "Arash Vahdat",
+      "aff": "NVIDIA",
+      "url": "https://research.nvidia.com/person/arash-vahdat",
+      "img": "https://research.nvidia.com/sites/default/files/person/IMG_0230-10.jpg",
+      "status": "Tentative",
+      "is_placeholder": false
+    },
+    {
+      "name": "Vikas Chandra",
+      "aff": "Atoms",
+      "url": "https://v-chandra.github.io/",
+      "img": "https://avatars.githubusercontent.com/u/16296427?s=1024",
+      "status": "",
+      "is_placeholder": false
+    },
+    {
+      "name": "Shuangfei Zhai",
+      "aff": "Google DeepMind",
+      "url": "https://www.linkedin.com/in/shuangfei-zhai/",
+      "img": "edge_pics/placeholder_shuangfei_zhai.svg",
+      "status": "",
+      "is_placeholder": true
+    },
+    {
+      "name": "Xiaoyu Xiang",
+      "aff": "Meta Reality Labs",
+      "url": "https://xiaoyux1ang.github.io/",
+      "img": "https://ecv-workshop.github.io/images/Xiaoyu.png",
+      "status": "",
+      "is_placeholder": false
+    },
+    {
+      "name": "Haven Feng",
+      "aff": "UC Berkeley / Stealth",
+      "url": "https://havenfeng.github.io/",
+      "img": "https://havenfeng.github.io/images/HavenFeng_v2.jpg?v=2",
+      "status": "",
+      "is_placeholder": false
+    },
+    {
+      "name": "Yinfei Yang",
+      "aff": "Elorian",
+      "url": "https://sites.google.com/site/yinfeiyang",
+      "img": "edge_pics/placeholder_yinfei_yang.svg",
+      "status": "",
+      "is_placeholder": true
+    }
+  ],
+  "organizers": [
+    {
+      "name": "Felix Juefei Xu",
+      "aff": "Google DeepMind",
+      "url": "https://xujuefei.com/",
+      "img": "edge_pics/felix_louvre_zoom.jpg",
+      "is_placeholder": false
+    },
+    {
+      "name": "Chenfeng Xu",
+      "aff": "UT Austin",
+      "url": "https://www.chenfengx.com/",
+      "img": "edge_pics/chenfeng.png",
+      "is_placeholder": false
+    },
+    {
+      "name": "Tingbo Hou",
+      "aff": "Google DeepMind",
+      "url": "https://scholar.google.com/citations?user=u-UDZcsAAAAJ",
+      "img": "edge_pics/tingbo1.jpeg",
+      "is_placeholder": false
+    },
+    {
+      "name": "Ziqi Huang",
+      "aff": "Nanyang Technological University",
+      "url": "https://ziqihuangg.github.io/",
+      "img": "edge_pics/ziqi.jpg",
+      "is_placeholder": false
+    },
+    {
+      "name": "Tianrui Feng",
+      "aff": "UT Austin",
+      "url": "https://jerryfeng2003.github.io/",
+      "img": "https://avatars.githubusercontent.com/u/110287681?s=1024&v=4",
+      "is_placeholder": false
+    },
+    {
+      "name": "Shijia Yang",
+      "aff": "UT Austin",
+      "url": "https://bronyayang.github.io/personal_website/",
+      "img": "edge_pics/placeholder_shijia_yang.svg",
+      "is_placeholder": true
+    }
+  ]
+}

@@ -1,28 +1,11 @@
-<!DOCTYPE html>
-
-<html data-bs-theme="dark" lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>CVPR 2027 J2A Workshop | Journey to the Awards</title>
-<link href="bootstrap.min.css" rel="stylesheet"/>
-<style>
-        body {
-            background-color: #1a1a2e;
-            color: #e0e0e0;
-        }
-        a {
-            color: #6ea8fe;
-        }
-        a:hover {
-            color: #9ec5fe;
-        }
-        .bg-body-tertiary {
-            background-color: #16213e !important;
-        }
-        .text-body-secondary {
-            color: #adb5bd !important;
-        }
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CVPR 2027 EDGE Workshop | Efficient and On-Device Generation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <style>
         .responsive-image {
             width: 50%;
             height: auto;
@@ -32,198 +15,180 @@
             height: auto;
         }
     </style>
-<meta content="The Second Workshop on Journey to the Awards (J2A): Generative AI for Movie-Grade Video Production, CVPR 2027, Seattle." name="description"/><style>
-/* J2A 2027: original CVPR 2026 J2A/EDGE Bootstrap layout retained; only colors and content updated. */
-:root {--j2a-accent:#b18cff;--j2a-accent-hover:#d4bcff;}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
-a{color:var(--j2a-accent)!important}a:hover{color:var(--j2a-accent-hover)!important}
-.navbar a,.navbar-brand{color:#eef0f6!important}.navbar .nav-link:hover{color:var(--j2a-accent-hover)!important}
-.fs-1 .j2a-violet{color:var(--j2a-accent)}
-.site-note{border-left:4px solid var(--j2a-accent);border-radius:3px;background:#24213c;padding:15px 19px;margin:22px auto}
-.row.speakers-row .col{padding-bottom:22px;min-width:200px}
-.row.speakers-row .rounded-circle{width:200px;height:200px;max-width:100%;object-fit:cover;object-position:center 26%;background:#252340;border:3px solid #43385e}
-.row.speakers-row h3,.row.organizer-row h3{margin-top:12px;margin-bottom:6px;font-size:1.3rem}
-.row.speakers-row p{margin-bottom:4px}
-.row.organizer-row .rounded-circle{width:200px;height:200px;max-width:100%;object-fit:cover;object-position:center 24%;background:#252340}
-.responsive-image{width:70% !important; max-width:850px;}
-.responsive-image img{width:100%;height:auto;object-fit:cover;}
-header .responsive-image{margin-bottom:5px}
-header h2{font-size:clamp(1.05rem,2.6vw,1.65rem);margin-top:15px}
-footer p{padding-left:10px;padding-right:10px}
-@media(max-width:767px){.responsive-image{width:96% !important}.row.speakers-row .col{min-width:150px}.row.speakers-row .rounded-circle{width:150px;height:150px}.row.organizer-row .rounded-circle{width:145px;height:145px}.row.speakers-row h3,.row.organizer-row h3{font-size:1.12rem}.container .lead{font-size:1.06rem}}
-</style><script>
-function j2aPortraitFallback(img) {
-  const step = Number(img.dataset.retryStage || '0');
-  img.dataset.retryStage = String(step+1);
-  if (step === 0 && img.dataset.photoProxy) {
-    img.src = img.dataset.photoProxy;
-  } else if (step === 1 && img.dataset.photoOriginal) {
-    img.src = img.dataset.photoOriginal;
-  } else {
-    img.onerror = null;
-    img.src = img.dataset.photoPlaceholder || '';
-  }
-}
-</script></head>
-<body>
-<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+  
+    <style>
+      :root { --edge-accent: #087E93; --edge-accent-deep: #08546a; }
+      html { scroll-behavior:smooth; }
+      .navbar-brand strong {color:#123b4d}
+      a {color:var(--edge-accent-deep)}
+      a:hover {color:var(--edge-accent)}
+      .responsive-image {width:50%;}
+      .responsive-image img {width:100%;height:auto;object-fit:contain;}
+      .edge-speaker-grid .edge-col, .edge-organizer-grid .edge-col {padding-bottom:22px;}
+      .edge-speaker-grid .rounded-circle {width:200px;height:200px;max-width:100%;object-fit:cover;object-position:center 24%;background:#eaf2f4;border:3px solid #e2eff2;}
+      .edge-organizer-grid .rounded-circle {width:150px;height:150px;max-width:100%;object-fit:cover;object-position:center 24%;background:#eaf2f4;border:3px solid #e2eff2;}
+      .edge-speaker-grid a, .edge-organizer-grid a {text-decoration:none;}
+      .edge-speaker-grid h3 {font-size:1.35rem;margin-top:.65rem;margin-bottom:.12rem;}
+      .edge-organizer-grid h5 {font-size:1.1rem;margin-top:.5rem;margin-bottom:.12rem;}
+      .edge-speaker-grid p, .edge-organizer-grid p {margin-bottom:.15rem;}
+      .edge-status {font-size:.82rem;color:var(--edge-accent-deep);display:block;margin-top:5px;}
+      .edge-info {background:#f4fafb;border-left:4px solid var(--edge-accent);padding:17px 22px;border-radius:0 7px 7px 0;}
+      .site-history {font-size:.92rem;color:#596d77;}
+      @media (max-width:767px) {.responsive-image {width:88%} .edge-speaker-grid .rounded-circle {width:152px;height:152px} .edge-organizer-grid .rounded-circle {width:124px;height:124px}}
+    </style>
+</head>
+
+  <body>
+
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <strong>CVPR 2027 EDGE Workshop</strong>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#overview">Overview and Call for Papers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#speakers">Speakers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#schedule">Schedule</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#organizers">Organizers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#dates">Important Dates</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+    <div class="container">
+    <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+      
+
+<!--      <img src="edge_pics/cvpr_2024.jpg" width="600">-->
+
+	<div class="responsive-image">
+        <img src="edge_pics/cvpr_2027_tight.png" width="600" alt="CVPR 2027, Seattle">
+    </div>
+		<!-- <rect width="100%" height="100%"></rect> -->
+        <!-- <span> </span>  -->
+		
+		<div class="text-center">
+		<span class="fs-1"><b>The 4th Workshop on <span style="color:#087E93">E</span>fficient and On-<span style="color:#087E93">D</span>evice <span style="color:#087E93">Ge</span>neration (<span style="color:#087E93">EDGE</span>)</b> </span>
+		</div>
+		 
+		<ul class="nav nav-pills">
+			<h2>CVPR 2027, Seattle, Washington · June 20 or 21 (exact date TBA)</h2>
+	
+<!--      <li class="nav-item"><a href="#papers" class="nav-link active" aria-current="page">Papers</a></li>-->
+<!--      <li class="nav-item"><a href="#speakers" class="nav-link active" aria-current="page">Speakers</a></li>-->
+      </ul>
+    </header>
+  </div>
+
+
+
+<!--<br>-->
+<!--<hr>-->
+<!--<br>-->
+<div class="text-center" id="overview"><h1>Overview and Call for Papers</h1></div><br>
 <div class="container">
-<a class="navbar-brand" href="#">
-<strong>CVPR 2027 J2A Workshop</strong>
-</a>
-<button aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
-<span class="navbar-toggler-icon"></span>
-</button>
-<div class="collapse navbar-collapse" id="navbarNav">
-<ul class="navbar-nav ms-auto">
-<li class="nav-item">
-<a class="nav-link" href="#overview">Overview and Call for Papers</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#speakers">Speakers</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#schedule">Schedule</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#organizers">Organizers</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#dates">Important Dates</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#contact">Contact</a>
-</li>
-</ul>
-</div>
-</div>
-</nav>
-<div class="container">
-<header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom"><div class="responsive-image"><img alt="Cinematic J2A artwork, adapted from J2A 2026" src="edge_pics/j2a_2027_cinematic_header.jpg"/></div>
-<div class="text-center"><span class="fs-1"><b>The Second Workshop on <span class="j2a-violet">Journey to the Awards</span>: Generative AI for Movie-Grade Video Production (<span class="j2a-violet">J2A</span>)</b></span></div>
-<ul class="nav nav-pills"><h2>CVPR 2027, Seattle, Washington · June 20 or 21 (exact date TBA)</h2></ul></header>
-</div>
-<div class="text-center" id="overview">
-<h1>Overview and Call for Papers</h1>
-</div>
-<br/>
-<div class="container"><p class="lead">The <strong>Second Workshop on Journey to the Awards (J2A): Generative AI for Movie-Grade Video Production</strong> at CVPR 2027 explores the technical foundations for studio-caliber generative filmmaking. Building on our inaugural CVPR 2026 edition, J2A brings together researchers developing frontier video foundation models, native audio-video generation, long-form narrative consistency, creative controllability, cinematic editing, and production-ready multimedia AI. The workshop connects advances in generative model architectures, data, training, post-training, and evaluation with the practical challenges of movie-grade video production.</p>
-<p class="lead">Topics include, but are not limited to:</p><ul class="lead">
-<li> <strong>Generative Video Modeling:</strong> </li>
-<ul>
-<li> Movie-grade video generation with diffusion models, autoregressive models, and hybrids. </li>
-<li> Long-form video generation with multi-scene temporal coherence and cinematic structure. </li>
-<li> Multimodal prompting techniques for narrative-driven generation. </li>
-<li> Large-scale datasets for cinematic video generation. </li>
-</ul>
-<li> <strong>Generative AI in Pre-Production:</strong> </li>
-<ul>
-<li> Script-to-video generation. </li>
-<li> AI-assisted storyboarding and shot planning.  </li>
-<li> AI-assisted casting and character design.  </li>
-<li> Multimodal LLMs for script writing and narrative coherence. </li>
-</ul>
-<li> <strong>Generative AI in Production:</strong> </li>
-<ul>
-<li> Virtual cinematography ("previz") and camera control.</li>
-<li> AI-driven directing and scene composition.</li>
-<li> Multi-agent collaboration for scene orchestration (coordinated arrangement and control of all visual, auditory, and narrative elements within a scene). </li>
-<li> Real-time feedback and (production-time) editing tools for movie creators. </li>
-</ul>
-<li> <strong>Generative AI in Post-Production:</strong> </li>
-<ul>
-<li> AI-assisted (semi-)automatic trailer generation.  </li>
-<li> AI-powered editing and director's cuts.  </li>
-<li> AI-assisted VFX generation, digital intermediate processing, and content enhancement. </li>
-</ul>
-<li> <strong>Evaluation and Quality Metrics:</strong> </li>
-<ul>
-<li> Benchmarking cinematic quality in AI-generated videos. </li>
-<li> Subjective vs. objective evaluation in creative media.  </li>
-<li> Assessing narrative consistency and audience engagement.  </li>
-</ul>
-</ul><p class="lead site-note"><strong>J2A 2027 has been accepted at CVPR 2027.</strong> The workshop will take place in Seattle on <strong>June 20 or 21, 2027</strong>. The exact session date, room, and technical program will be announced.</p>
-<p class="lead"><strong>Call for Papers:</strong> Submission instructions, paper tracks, deadlines, and the OpenReview link will be announced. Please do not use the J2A 2026 submission portal for J2A 2027.</p>
-<p class="lead">Explore the <a href="https://cvpr26-j2a.github.io/" rel="noopener noreferrer" target="_blank">inaugural J2A 2026 workshop</a>.</p>
-<p class="lead"><img alt="X logo" src="edge_pics/x_logo.svg" style="width:20px;height:20px;vertical-align:middle;margin-right:5px;filter:invert(1);"/> Follow <a href="https://x.com/felixudr" rel="noopener noreferrer" target="_blank">@felixudr</a> for announcements and updates.</p></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="speakers">
-<h1>Speakers</h1>
-</div>
-<br/>
-<div class="container text-center"><div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4 justify-content-center speakers-row"><div class="col"><a href="https://www.linkedin.com/in/john-yang-80aa796/" rel="noopener noreferrer" target="_blank"><img alt="Jianchao (John) Yang portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/jianchao_yang.jpg" width="200"/><h3 class="fw-normal">Jianchao (John) Yang</h3></a><p style="color:#adb5bd">Adobe</p></div><div class="col"><a href="https://scholar.google.com/citations?hl=en&amp;user=CO5_QMwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" rel="noopener noreferrer" target="_blank"><img alt="Luis Cobo portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/luis_cobo.jpg" width="200"/><h3 class="fw-normal">Luis Cobo</h3></a><p style="color:#adb5bd">Google DeepMind</p></div><div class="col"><a href="https://yue-cao.me/" rel="noopener noreferrer" target="_blank"><img alt="Yue Cao portrait" class="rounded-circle" data-photo-original="https://yue-cao.me/assets/media/WechatIMG57.jpeg" data-photo-placeholder="edge_pics/placeholder_yue_cao.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Fyue-cao.me%2Fassets%2Fmedia%2FWechatIMG57.jpeg&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/yue_cao.jpg" style='background: #25223d url("edge_pics/placeholder_yue_cao.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Yue Cao</h3></a><p style="color:#adb5bd">Sand AI</p></div><div class="col"><a href="https://alanspike.github.io/" rel="noopener noreferrer" target="_blank"><img alt="Jian Ren portrait" class="rounded-circle" data-photo-original="https://snap-research.github.io/representations-for-creativity/figures/jian.png" data-photo-placeholder="edge_pics/placeholder_jian_ren.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Fsnap-research.github.io%2Frepresentations-for-creativity%2Ffigures%2Fjian.png&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/jian_ren.jpg" style='background: #25223d url("edge_pics/placeholder_jian_ren.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Jian Ren</h3></a><p style="color:#adb5bd">Netflix</p></div><div class="col"><a href="https://jimeiyang.github.io/" rel="noopener noreferrer" target="_blank"><img alt="Jimei Yang portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/jimei.jpg" width="200"/><h3 class="fw-normal">Jimei Yang</h3></a><p style="color:#adb5bd">Runway</p></div><div class="col"><a href="https://www.conniehe7.com/" rel="noopener noreferrer" target="_blank"><img alt="Connie (Qin) He portrait" class="rounded-circle" data-photo-original="https://d13jj08vfqimqg.cloudfront.net/uploads/image/gallery_image/29888/Connie.png" data-photo-placeholder="edge_pics/placeholder_connie_he.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Fd13jj08vfqimqg.cloudfront.net%2Fuploads%2Fimage%2Fgallery_image%2F29888%2FConnie.png&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/connie_he.jpg" style='background: #25223d url("edge_pics/placeholder_connie_he.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Connie (Qin) He</h3></a><p style="color:#adb5bd">Google DeepMind</p></div><div class="col"><a href="https://elbayadm.github.io/" target="_blank" rel="noopener noreferrer"><img alt="Maha Elbayad portrait" class="rounded-circle" data-photo-original="https://elbayadm.github.io/assets/img/profile_pic.jpg" data-photo-placeholder="edge_pics/placeholder_maha_elbayad.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Felbayadm.github.io%2Fassets%2Fimg%2Fprofile_pic.jpg&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/maha_elbayad.jpg" style='background: #25223d url("edge_pics/placeholder_maha_elbayad.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Maha Elbayad</h3></a><p style="color:#adb5bd">Meta FAIR</p></div><div class="col"><a href="https://ryanlee.fyi/" rel="noopener noreferrer" target="_blank"><img alt="Ryan Lee portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/ryan_lee.jpg" width="200"/><h3 class="fw-normal">Ryan Lee</h3></a><p style="color:#adb5bd">MiniMax</p></div></div></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="schedule"><h1>Schedule</h1></div>
-<br/>
-<div class="container text-center"><p class="lead">The J2A 2027 invited talks, presentation times, and session details will be announced soon.</p><p>Workshop dates: June 20–21, 2027 · Seattle, Washington (J2A exact day TBA)</p></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="accepted-papers">
-<h1>Accepted Papers</h1>
-</div>
-<br/>
-<div class="container"><p class="lead text-center">J2A 2027 paper submissions and accepted papers will be posted here once available.</p></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="organizers">
-<h1>Organizing Committee</h1>
-</div>
-<br/>
-<div class="container text-center">
-<div class="row row-cols-2 row-cols-md-3 g-4 justify-content-center organizer-row">
-<div class="col">
-<a href="https://xujuefei.com/">
-<img alt="Organizing committee portrait" class="rounded-circle" height="200" loading="lazy" src="edge_pics/felix.jpg" width="200"/><rect height="100%" width="100%"></rect>
-<h3 class="fw-normal">Felix Juefei-Xu</h3>
-</a>
-<p style="color:grey">Google DeepMind</p>
-</div>
-<div class="col">
-<a href="https://www.imdb.com/name/nm3148163/">
-<img alt="Organizing committee portrait" class="rounded-circle" height="200" loading="lazy" src="edge_pics/stephane_2.jpeg" width="200"/><rect height="100%" width="100%"></rect>
-<h3 class="fw-normal">Stephane Grabli</h3>
-</a>
-<p style="color:grey">Meta</p>
-</div>
-<div class="col">
-<a href="https://cliangyu.com/">
-<img alt="Organizing committee portrait" class="rounded-circle" height="200" loading="lazy" src="edge_pics/leon.jpeg" width="200"/><rect height="100%" width="100%"></rect>
-<h3 class="fw-normal">Leon Liangyu Chen</h3>
-</a>
-<p style="color:grey">Stanford</p>
-</div>
-</div>
-</div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="dates">
-<h1>Important Dates</h1>
-</div>
-<br/>
-<div class="container lead"><ul class="lead"><li><strong>J2A workshop:</strong> June 20 or 21, 2027, Seattle (exact session day and room TBA)</li><li><strong>Paper submission deadline:</strong> To be announced</li><li><strong>Author notification:</strong> To be announced</li><li><strong>Camera-ready deadline:</strong> To be announced</li></ul></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="sponsor">
-<h1>Sponsor</h1>
-<div class="responsive-image mx-auto" style="margin-bottom: 1em;">
-</div>
-</div>
-<br/>
-<br/>
-<br/>
-<div class="container text-center">
-<h4>Please <a href="#contact">contact us</a> (see bottom of this page) if you are interested in sponsoring this workshop!</h4>
-</div>
-<br/>
-<footer class="py-5 text-center text-body-secondary bg-body-tertiary" id="contact"><p>Please contact <a href="mailto:juefei.xu@gmail.com">Felix Juefei Xu</a> if you have questions.</p><p>Website follows the original <a href="https://cvpr26-j2a.github.io/">J2A 2026 workshop template</a>.</p><p>CVPR 2027 J2A Workshop</p><p class="mb-0"><a href="#">Back to top</a></p></footer>
-<script src="bootstrap.bundle.min.js"></script>
-</body>
-</html>
+<p class="lead">The <strong>Fourth Workshop on Efficient and On-Device Generation (EDGE)</strong> at CVPR 2027 brings together researchers advancing high-quality, efficient generative AI in computer vision. We focus on reducing training and inference costs, memory footprint, and latency, while enabling practical deployment on resource-constrained devices. EDGE 2027 also welcomes advances in real-time video, interactive world generation, and efficient 3D and multimodal synthesis.</p>
+<p class="lead">
+The topics involved in the workshop include but are not limited to:
+</p>
+
+    <ul class="lead">
+
+    <li> <strong>Modeling efficiency:</strong> </li>
+	
+		<ul>
+		<li> Design of efficient modules and algorithms for generative models. </li>
+		<li> Efficient architecture for generative models: auto-encoders, diffusion, GAN, autoregressive models, etc. </li>
+		<li> Efficient transformers and state-space models. </li>
+		</ul>
+    
+    <li> <strong>Training efficiency:</strong> </li>
+	
+		<ul>
+		<li> Methods for reducing the memory footprint of training generative models. </li>
+		<li> Using knowledge distillation to support model compression. </li>
+		<li> Hardware-aware training acceleration and energy efficient computing. </li>
+		<li> Online training under edge constraints. </li>
+		<li> Parameter efficient tuning. </li>	
+		<li> Mixed pre-training to enable downstream tasks via lightweight tuning. </li>
+		</ul>
+	    
+    <li> <strong>Inference efficiency:</strong> </li>
+		
+		<ul>
+		<li> Techniques for reducing the computational complexity of generative models, such as quantization, sparsification, and MoEs. </li>
+		<li> Advanced sampling techniques for fast inference. </li>
+		<li> Approaches for efficient deployment and distribution generative models across multiple devices or edge devices. </li>	
+		<li> Hardware-aware inference acceleration and energy efficient computing. </li>
+		</ul>
+		
+
+    <li> <strong>Data efficiency:</strong> </li>
+					
+		<ul>
+		<li> Few-shot diffusion model. </li>
+		<li> Generative model finetuning. </li>
+		<li> Training generative models with fewer data. </li>					
+		</ul>					
+
+    <li> <strong>Application-specific efficiency:</strong> </li>
+					
+		<ul>
+		<li> Applications of efficient generative AI in computer vision, such as image / video generation, image / video editing, style transfer, and super-resolution. </li>
+		<li> Efficient personalization and post-generation editing. </li>
+		<li> Efficient generative models for real-time video synthesis: talking head, vitual try-on, gaming engine, etc. </li>						
+		</ul>
+ 
+    </ul>
+
+<p class="lead edge-info"><strong>CVPR 2027 workshop accepted.</strong> EDGE will take place in Seattle, Washington, on <strong>June 20 or 21, 2027</strong>; the specific date, session time, and room will be announced. Paper submission guidelines, deadlines, and the OpenReview link will be posted once finalized.</p>
+<p class="lead"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/X_logo_2023.svg" alt="X logo" style="width:20px;height:20px;vertical-align:middle;margin-right:5px;"> Please follow <a href="https://x.com/felixudr" target="_blank" rel="noopener">@felixudr</a> for announcements and updates.</p>
+</div><br><hr><br>
+<div class="text-center" id="speakers"><h1>Speakers</h1></div><br>
+<div class="container text-center"><div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4 justify-content-center edge-speaker-grid"><div class="col edge-col"><a href="https://www.linkedin.com/in/drivasco/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/diego_rivas.jpg" alt="Diego Rivas" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_diego_rivas.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Diego Rivas</h3></a><p style="color:grey">Google DeepMind</p></div>
+<div class="col edge-col"><a href="https://yilundu.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://genbot-workshop.github.io/gfx/speakers/yilun_du.png" alt="Yilun Du" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_yilun_du.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Yilun Du</h3></a><p style="color:grey">Harvard University</p></div>
+
+<!-- <div class="col edge-col"><a href="https://research.nvidia.com/person/arash-vahdat" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://research.nvidia.com/sites/default/files/person/IMG_0230-10.jpg" alt="Arash Vahdat" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_arash_vahdat.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Arash Vahdat</h3></a><p style="color:grey">NVIDIA</p><span class="edge-status">Tentative</span></div> -->
+
+<div class="col edge-col"><a href="https://research.nvidia.com/person/arash-vahdat" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://research.nvidia.com/sites/default/files/person/IMG_0230-10.jpg" alt="Arash Vahdat" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_arash_vahdat.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Arash Vahdat</h3></a><p style="color:grey">NVIDIA</p></div>
+
+
+
+<div class="col edge-col"><a href="https://v-chandra.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://avatars.githubusercontent.com/u/16296427?s=1024" alt="Vikas Chandra" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_vikas_chandra.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Vikas Chandra</h3></a><p style="color:grey">Atoms</p></div>
+<div class="col edge-col"><a href="https://www.linkedin.com/in/shuangfei-zhai/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/shuangfei.jpeg" alt="Shuangfei Zhai" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_shuangfei_zhai.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Shuangfei Zhai</h3></a><p style="color:grey">Google DeepMind</p></div>
+<div class="col edge-col"><a href="https://xiaoyux1ang.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://ecv-workshop.github.io/images/Xiaoyu.png" alt="Xiaoyu Xiang" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_xiaoyu_xiang.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Xiaoyu Xiang</h3></a><p style="color:grey">Meta Reality Labs</p></div>
+<div class="col edge-col"><a href="https://havenfeng.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://havenfeng.github.io/images/HavenFeng_v2.jpg?v=2" alt="Haven Feng" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_haven_feng.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Haven Feng</h3></a><p style="color:grey">UC Berkeley / Stealth</p></div>
+<div class="col edge-col"><a href="https://sites.google.com/site/yinfeiyang" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/yinfei_sq.png" alt="Yinfei Yang" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_yinfei_yang.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Yinfei Yang</h3></a><p style="color:grey">Elorian</p></div></div></div><br><hr><br>
+<div class="text-center" id="schedule"><h1>Schedule</h1></div><br><div class="container text-center"><p class="lead">The EDGE 2027 speaker program and exact workshop time will be announced soon.</p><p class="site-history">Workshop dates: June 20–21, 2027 · Seattle, Washington (EDGE session date TBA)</p></div><br><hr><br>
+<div class="text-center" id="accepted-papers"><h1>Accepted Papers</h1></div><br><div class="container text-center"><p class="lead">Paper submission information and accepted papers for EDGE 2027 will be posted here when available.</p></div><br><hr><br>
+<div class="text-center" id="organizers"><h1>Organizing Committee</h1></div><br><div class="container text-center"><div class="row row-cols-2 row-cols-md-3 row-cols-lg-3 g-4 justify-content-center edge-organizer-grid"><div class="col edge-col"><a href="https://xujuefei.com/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/felix.jpg" alt="Felix Juefei Xu" width="150" height="150" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_felix_juefei_xu.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Felix Juefei Xu</h5></a><p style="color:grey">Google DeepMind</p></div>
+<div class="col edge-col"><a href="https://www.chenfengx.com/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/chenfeng.png" alt="Chenfeng Xu" width="150" height="150" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_chenfeng_xu.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Chenfeng Xu</h5></a><p style="color:grey">UT Austin</p></div>
+<div class="col edge-col"><a href="https://scholar.google.com/citations?user=u-UDZcsAAAAJ" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/tingbo1.jpeg" alt="Tingbo Hou" width="150" height="150" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_tingbo_hou.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Tingbo Hou</h5></a><p style="color:grey">Google DeepMind</p></div>
+<div class="col edge-col"><a href="https://ziqihuangg.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/ziqi_huang.jpg" alt="Ziqi Huang" width="150" height="150" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_ziqi_huang.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Ziqi Huang</h5></a><p style="color:grey">Nanyang Technological University</p></div>
+<div class="col edge-col"><a href="https://jerryfeng2003.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/tianrui_feng.jpg" alt="Tianrui Feng" width="150" height="150" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_tianrui_feng.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Tianrui Feng</h5></a><p style="color:grey">UT Austin</p></div>
+<div class="col edge-col"><a href="https://bronyayang.github.io/personal_website/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/shijia.jpg" alt="Shijia Yang" width="150" height="150" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_shijia_yang.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Shijia Yang</h5></a><p style="color:grey">UT Austin</p></div></div></div><br><hr><br>
+<div class="text-center" id="dates"><h1>Important Dates</h1></div><br><div class="container lead"><ul class="lead"><li><strong>EDGE 2027 workshop:</strong> June 20 or 21, 2027 (exact day, time, and room TBA)</li><li><strong>Submission deadline:</strong> To be announced</li><li><strong>Author notification:</strong> To be announced</li><li><strong>Camera-ready deadline:</strong> To be announced</li></ul></div><br><hr><br>
+<div class="text-center" id="sponsor"><h1>Sponsor</h1></div><br><div class="container text-center"><p class="lead">Interested in sponsoring EDGE 2027? Please <a href="#contact">contact the organizing committee</a>.</p></div><br>
+<footer class="py-5 text-center text-body-secondary bg-body-tertiary" id="contact"><p>Please contact <a href="mailto:juefei.xu@gmail.com">Felix Juefei Xu</a> or <a href="mailto:houtingbo@gmail.com">Tingbo Hou</a> if you have questions.</p><p>Layout adapted from the <a href="https://cvpr26-edge.github.io/">CVPR 2026 EDGE workshop website</a>.</p><p>CVPR 2027 EDGE Workshop</p><p class="mb-0"><a href="#">Back to top</a></p></footer>
+</body></html>
