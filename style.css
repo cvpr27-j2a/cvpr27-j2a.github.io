@@ -1,0 +1,187 @@
+/* Keep the original J2A Bootstrap type, widths and colors. */
+:root {
+  --j2a-background: #1a1a2e;
+  --j2a-bar: #16213e;
+  --j2a-accent: #b18cff;
+  --j2a-accent-hover: #d4bcff;
+  --j2a-copy: #e0e0e0;
+  --j2a-muted: #adb5bd;
+  --j2a-line: #43385e;
+  --j2a-note: #24213c;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 78px; }
+body { background: var(--j2a-background); color: var(--j2a-copy); }
+a, .j2a-violet { color: var(--j2a-accent); }
+a:hover { color: var(--j2a-accent-hover); }
+:focus-visible { outline: 3px solid var(--j2a-accent-hover); outline-offset: 4px; }
+.bg-body-tertiary { background-color: var(--j2a-bar) !important; }
+.text-body-secondary { color: var(--j2a-muted) !important; }
+
+.navbar a { color: #eef0f6; }
+.navbar .nav-link:hover, .navbar .nav-link:focus-visible { color: var(--j2a-accent-hover); }
+.navbar .nav-link[aria-current] { color: var(--j2a-accent); }
+
+/* Size the banner independently of Bootstrap's text columns. */
+.banner {
+  display: block;
+  width: 92%;
+  max-width: 1160px;
+  height: auto;
+  margin: 0 auto 5px;
+}
+.hero h1 { margin: 0; line-height: inherit; }
+.hero .meta { font-size: clamp(1.05rem, 2.6vw, 1.65rem); margin-top: 15px; }
+
+section { padding-bottom: 40px; }
+section + section { padding-top: 40px; border-top: 1px solid rgb(224 224 224 / 25%); }
+section h2 {
+  font-size: calc(1.375rem + 1.5vw);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.site-note {
+  border-left: 4px solid var(--j2a-accent);
+  border-radius: 3px;
+  background: var(--j2a-note);
+  padding: 15px 19px;
+  margin: 22px auto;
+}
+.social-logo { vertical-align: middle; margin-right: 5px; filter: invert(1); }
+footer p { padding-inline: 10px; }
+
+/* The portrait opens a dialog. The name is a regular profile link. */
+.hint { margin: -18px auto 32px; color: var(--j2a-muted); }
+.speakers-row .col { padding-bottom: 22px; }
+.portrait {
+  display: block;
+  width: 200px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #252340;
+  border: 0;
+  transition: box-shadow .2s, border-color .2s;
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 26%;
+}
+.speakers .portrait { border: 3px solid var(--j2a-line); }
+.organizers .portrait img { object-position: center 24%; }
+button.portrait:hover {
+  border-color: var(--j2a-accent);
+  box-shadow: 0 0 0 4px rgb(177 140 255 / 18%);
+}
+.person h3 { margin: 12px 0 6px; font-size: 1.3rem; }
+.speakers .person p { color: var(--j2a-muted); margin-bottom: 4px; }
+.organizers .person p { color: grey; }
+
+/* Native disclosure controls work without JavaScript. */
+details { border-bottom: 1px solid var(--j2a-line); }
+details:first-child { border-top: 1px solid var(--j2a-line); }
+summary {
+  display: flex;
+  align-items: baseline;
+  gap: 17px;
+  position: relative;
+  padding: 16px 35px 16px 0;
+  list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary span { font-size: 1rem; font-weight: 400; color: var(--j2a-muted); }
+summary:hover strong, details[open] strong, details li::marker { color: var(--j2a-accent); }
+summary::before, summary::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 1px);
+  right: 6px;
+  width: 15px;
+  height: 2px;
+  background: var(--j2a-accent);
+}
+summary::before { transform: rotate(90deg); }
+details[open] summary::before { display: none; }
+details ul { margin: 0 0 20px; }
+details li { margin-bottom: 6px; }
+
+/* Shared speaker and organizer biography. */
+body:has(dialog[open]) { overflow: hidden; }
+dialog {
+  color: var(--j2a-copy);
+  background: var(--j2a-note);
+  border: 1px solid var(--j2a-line);
+  border-radius: 16px;
+  width: min(94vw, 490px);
+  max-height: 88vh;
+  max-height: 88dvh;
+  padding: 33px;
+  text-align: center;
+  overscroll-behavior: contain;
+}
+dialog::backdrop { background: rgb(8 8 25 / 79%); backdrop-filter: blur(5px); }
+.dismiss {
+  position: absolute;
+  z-index: 1;
+  right: 10px;
+  top: 10px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: inherit;
+  font-size: 1.9rem;
+  line-height: 1;
+  background: transparent;
+}
+.dismiss:hover { color: var(--j2a-accent); }
+dialog .portrait { width: 130px; }
+dialog h2 { margin: 20px auto 4px; font-size: 1.65rem; }
+#profile-affiliation { color: var(--j2a-muted); }
+#profile-bio { text-align: left; }
+#profile-site { font-weight: 600; }
+
+@media (min-width: 1200px) {
+  section h2 { font-size: 2.5rem; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar { --bs-navbar-nav-link-padding-x: .37rem; }
+}
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    position: absolute;
+    inset: 100% 0 auto;
+    max-height: calc(100dvh - 56px);
+    overflow-y: auto;
+    padding-inline: max(12px, (100% - 696px) / 2);
+    background: var(--j2a-bar);
+    border-bottom: 1px solid var(--j2a-line);
+  }
+  .navbar-collapse.collapsing { overflow: hidden; }
+  summary { flex-direction: column; gap: 2px; }
+}
+@media (max-width: 767.98px) {
+  .navbar-collapse { padding-inline: max(12px, (100% - 516px) / 2); }
+  .banner { width: 100%; }
+  .speakers .portrait { width: 150px; }
+  .organizers .portrait { width: 145px; }
+  .person h3 { font-size: 1.12rem; }
+  .container .lead { font-size: 1.06rem; }
+  .hint, summary span { font-size: .94rem; }
+  dialog { padding: 25px 20px; }
+}
+@media (max-width: 359.98px) {
+  .navbar-brand { font-size: 1rem; margin-right: 0; }
+  .navbar-toggler { padding-inline: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

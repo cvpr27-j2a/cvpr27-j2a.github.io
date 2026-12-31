@@ -1,229 +1,277 @@
-<!DOCTYPE html>
-
-<html data-bs-theme="dark" lang="en">
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>CVPR 2027 J2A Workshop | Journey to the Awards</title>
-<link href="bootstrap.min.css" rel="stylesheet"/>
-<style>
-        body {
-            background-color: #1a1a2e;
-            color: #e0e0e0;
-        }
-        a {
-            color: #6ea8fe;
-        }
-        a:hover {
-            color: #9ec5fe;
-        }
-        .bg-body-tertiary {
-            background-color: #16213e !important;
-        }
-        .text-body-secondary {
-            color: #adb5bd !important;
-        }
-        .responsive-image {
-            width: 50%;
-            height: auto;
-        }
-        .responsive-image img {
-            width: 100%;
-            height: auto;
-        }
-    </style>
-<meta content="The Second Workshop on Journey to the Awards (J2A): Generative AI for Movie-Grade Video Production, CVPR 2027, Seattle." name="description"/><style>
-/* J2A 2027: original CVPR 2026 J2A/EDGE Bootstrap layout retained; only colors and content updated. */
-:root {--j2a-accent:#b18cff;--j2a-accent-hover:#d4bcff;}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
-a{color:var(--j2a-accent)!important}a:hover{color:var(--j2a-accent-hover)!important}
-.navbar a,.navbar-brand{color:#eef0f6!important}.navbar .nav-link:hover{color:var(--j2a-accent-hover)!important}
-.fs-1 .j2a-violet{color:var(--j2a-accent)}
-.site-note{border-left:4px solid var(--j2a-accent);border-radius:3px;background:#24213c;padding:15px 19px;margin:22px auto}
-.row.speakers-row .col{padding-bottom:22px;min-width:200px}
-.row.speakers-row .rounded-circle{width:200px;height:200px;max-width:100%;object-fit:cover;object-position:center 26%;background:#252340;border:3px solid #43385e}
-.row.speakers-row h3,.row.organizer-row h3{margin-top:12px;margin-bottom:6px;font-size:1.3rem}
-.row.speakers-row p{margin-bottom:4px}
-.row.organizer-row .rounded-circle{width:200px;height:200px;max-width:100%;object-fit:cover;object-position:center 24%;background:#252340}
-.responsive-image{width:70% !important; max-width:850px;}
-.responsive-image img{width:100%;height:auto;object-fit:cover;}
-header .responsive-image{margin-bottom:5px}
-header h2{font-size:clamp(1.05rem,2.6vw,1.65rem);margin-top:15px}
-footer p{padding-left:10px;padding-right:10px}
-@media(max-width:767px){.responsive-image{width:96% !important}.row.speakers-row .col{min-width:150px}.row.speakers-row .rounded-circle{width:150px;height:150px}.row.organizer-row .rounded-circle{width:145px;height:145px}.row.speakers-row h3,.row.organizer-row h3{font-size:1.12rem}.container .lead{font-size:1.06rem}}
-</style><script>
-function j2aPortraitFallback(img) {
-  const step = Number(img.dataset.retryStage || '0');
-  img.dataset.retryStage = String(step+1);
-  if (step === 0 && img.dataset.photoProxy) {
-    img.src = img.dataset.photoProxy;
-  } else if (step === 1 && img.dataset.photoOriginal) {
-    img.src = img.dataset.photoOriginal;
-  } else {
-    img.onerror = null;
-    img.src = img.dataset.photoPlaceholder || '';
-  }
-}
-</script></head>
-<body>
-<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
-<div class="container">
-<a class="navbar-brand" href="#">
-<strong>CVPR 2027 J2A Workshop</strong>
-</a>
-<button aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
-<span class="navbar-toggler-icon"></span>
-</button>
-<div class="collapse navbar-collapse" id="navbarNav">
-<ul class="navbar-nav ms-auto">
-<li class="nav-item">
-<a class="nav-link" href="#overview">Overview and Call for Papers</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#speakers">Speakers</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#schedule">Schedule</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#organizers">Organizers</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#dates">Important Dates</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#contact">Contact</a>
-</li>
-</ul>
-</div>
-</div>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CVPR 2027 J2A Workshop | Journey to the Awards</title>
+  <meta name="description" content="The Second Workshop on Journey to the Awards (J2A): Generative AI for Movie-Grade Video Production, CVPR 2027, Seattle.">
+  <meta name="theme-color" content="#16213e">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a href="#overview" class="visually-hidden-focusable">Skip to overview</a>
+<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top" aria-label="Workshop">
+  <div class="container">
+    <a class="navbar-brand" href="#top"><strong>CVPR 2027 J2A Workshop</strong></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="#overview">Overview</a></li>
+        <li><a class="nav-link" href="#speakers">Speakers</a></li>
+        <li><a class="nav-link" href="#schedule">Schedule</a></li>
+        <li><a class="nav-link" href="#organizers">Organizers</a></li>
+        <li><a class="nav-link" href="#dates">Important Dates</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li><a class="nav-link papers" href="#cfp">Call for Papers</a></li>
+      </ul>
+    </div>
+  </div>
 </nav>
-<div class="container">
-<header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom"><div class="responsive-image"><img alt="Cinematic J2A artwork, adapted from J2A 2026" src="edge_pics/j2a_2027_logo.png"/></div>
-<div class="text-center"><span class="fs-1"><b>The Second Workshop on <span class="j2a-violet">Journey to the Awards</span>: Generative AI for Movie-Grade Video Production (<span class="j2a-violet">J2A</span>)</b></span></div>
-<ul class="nav nav-pills"><h2>CVPR 2027, Seattle, Washington · June 20 or 21 (exact date TBA)</h2></ul></header>
-</div>
-<div class="text-center" id="overview">
-<h1>Overview and Call for Papers</h1>
-</div>
-<br/>
-<div class="container"><p class="lead">The <strong>Second Workshop on Journey to the Awards (J2A): Generative AI for Movie-Grade Video Production</strong> at CVPR 2027 explores the technical foundations for studio-caliber generative filmmaking. Building on our inaugural CVPR 2026 edition, J2A brings together researchers developing frontier video foundation models, native audio-video generation, long-form narrative consistency, creative controllability, cinematic editing, and production-ready multimedia AI. The workshop connects advances in generative model architectures, data, training, post-training, and evaluation with the practical challenges of movie-grade video production.</p>
-<p class="lead">Topics include, but are not limited to:</p><ul class="lead">
-<li> <strong>Generative Video Modeling:</strong> </li>
-<ul>
-<li> Movie-grade video generation with diffusion models, autoregressive models, and hybrids. </li>
-<li> Long-form video generation with multi-scene temporal coherence and cinematic structure. </li>
-<li> Multimodal prompting techniques for narrative-driven generation. </li>
-<li> Large-scale datasets for cinematic video generation. </li>
-</ul>
-<li> <strong>Generative AI in Pre-Production:</strong> </li>
-<ul>
-<li> Script-to-video generation. </li>
-<li> AI-assisted storyboarding and shot planning.  </li>
-<li> AI-assisted casting and character design.  </li>
-<li> Multimodal LLMs for script writing and narrative coherence. </li>
-</ul>
-<li> <strong>Generative AI in Production:</strong> </li>
-<ul>
-<li> Virtual cinematography ("previz") and camera control.</li>
-<li> AI-driven directing and scene composition.</li>
-<li> Multi-agent collaboration for scene orchestration (coordinated arrangement and control of all visual, auditory, and narrative elements within a scene). </li>
-<li> Real-time feedback and (production-time) editing tools for movie creators. </li>
-</ul>
-<li> <strong>Generative AI in Post-Production:</strong> </li>
-<ul>
-<li> AI-assisted (semi-)automatic trailer generation.  </li>
-<li> AI-powered editing and director's cuts.  </li>
-<li> AI-assisted VFX generation, digital intermediate processing, and content enhancement. </li>
-</ul>
-<li> <strong>Evaluation and Quality Metrics:</strong> </li>
-<ul>
-<li> Benchmarking cinematic quality in AI-generated videos. </li>
-<li> Subjective vs. objective evaluation in creative media.  </li>
-<li> Assessing narrative consistency and audience engagement.  </li>
-</ul>
-</ul><p class="lead site-note"><strong>J2A 2027 has been accepted at CVPR 2027.</strong> The workshop will take place in Seattle on <strong>June 20 or 21, 2027</strong>. The exact session date, room, and technical program will be announced.</p>
-<p class="lead"><strong>Call for Papers:</strong> Submission instructions, paper tracks, deadlines, and the OpenReview link will be announced. Please do not use the J2A 2026 submission portal for J2A 2027.</p>
-<p class="lead">Explore the <a href="https://cvpr26-j2a.github.io/" rel="noopener noreferrer" target="_blank">inaugural J2A 2026 workshop</a>.</p>
-<p class="lead"><img alt="X logo" src="edge_pics/x_logo.svg" style="width:20px;height:20px;vertical-align:middle;margin-right:5px;filter:invert(1);"/> Follow <a href="https://x.com/felixudr" rel="noopener noreferrer" target="_blank">@felixudr</a> for announcements and updates.</p></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="speakers">
-<h1>Speakers</h1>
-</div>
-<br/>
-<div class="container text-center"><div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4 justify-content-center speakers-row"><div class="col"><a href="https://www.linkedin.com/in/john-yang-80aa796/" rel="noopener noreferrer" target="_blank"><img alt="Jianchao (John) Yang portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/jianchao_yang.jpg" width="200"/><h3 class="fw-normal">Jianchao (John) Yang</h3></a><p style="color:#adb5bd">Adobe</p></div><div class="col"><a href="https://scholar.google.com/citations?hl=en&amp;user=CO5_QMwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" rel="noopener noreferrer" target="_blank"><img alt="Luis Cobo portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/luis_cobo.jpg" width="200"/><h3 class="fw-normal">Luis Cobo</h3></a><p style="color:#adb5bd">Google DeepMind</p></div><div class="col"><a href="https://yue-cao.me/" rel="noopener noreferrer" target="_blank"><img alt="Yue Cao portrait" class="rounded-circle" data-photo-original="https://yue-cao.me/assets/media/WechatIMG57.jpeg" data-photo-placeholder="edge_pics/placeholder_yue_cao.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Fyue-cao.me%2Fassets%2Fmedia%2FWechatIMG57.jpeg&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/yue_cao.jpg" style='background: #25223d url("edge_pics/placeholder_yue_cao.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Yue Cao</h3></a><p style="color:#adb5bd">Sand AI</p></div><div class="col"><a href="https://alanspike.github.io/" rel="noopener noreferrer" target="_blank"><img alt="Jian Ren portrait" class="rounded-circle" data-photo-original="https://snap-research.github.io/representations-for-creativity/figures/jian.png" data-photo-placeholder="edge_pics/placeholder_jian_ren.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Fsnap-research.github.io%2Frepresentations-for-creativity%2Ffigures%2Fjian.png&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/jian_ren.jpg" style='background: #25223d url("edge_pics/placeholder_jian_ren.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Jian Ren</h3></a><p style="color:#adb5bd">Netflix</p></div><div class="col"><a href="https://jimeiyang.github.io/" rel="noopener noreferrer" target="_blank"><img alt="Jimei Yang portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/jimei.jpg" width="200"/><h3 class="fw-normal">Jimei Yang</h3></a><p style="color:#adb5bd">Runway</p></div><div class="col"><a href="https://www.conniehe7.com/" rel="noopener noreferrer" target="_blank"><img alt="Connie (Qin) He portrait" class="rounded-circle" data-photo-original="https://d13jj08vfqimqg.cloudfront.net/uploads/image/gallery_image/29888/Connie.png" data-photo-placeholder="edge_pics/placeholder_connie_he.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Fd13jj08vfqimqg.cloudfront.net%2Fuploads%2Fimage%2Fgallery_image%2F29888%2FConnie.png&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/connie_he.jpg" style='background: #25223d url("edge_pics/placeholder_connie_he.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Connie (Qin) He</h3></a><p style="color:#adb5bd">Google DeepMind</p></div><div class="col"><a href="https://elbayadm.github.io/" target="_blank" rel="noopener noreferrer"><img alt="Maha Elbayad portrait" class="rounded-circle" data-photo-original="https://elbayadm.github.io/assets/img/profile_pic.jpg" data-photo-placeholder="edge_pics/placeholder_maha_elbayad.svg" data-photo-proxy="https://images.weserv.nl/?url=https%3A%2F%2Felbayadm.github.io%2Fassets%2Fimg%2Fprofile_pic.jpg&amp;w=640&amp;h=640&amp;fit=cover" decoding="async" height="200" loading="lazy" onerror="j2aPortraitFallback(this)" src="edge_pics/maha_elbayad.jpg" style='background: #25223d url("edge_pics/placeholder_maha_elbayad.svg") center / cover no-repeat' width="200"/><h3 class="fw-normal">Maha Elbayad</h3></a><p style="color:#adb5bd">Meta FAIR</p></div><div class="col"><a href="https://ryanlee.fyi/" rel="noopener noreferrer" target="_blank"><img alt="Ryan Lee portrait" class="rounded-circle" decoding="async" height="200" loading="lazy" src="edge_pics/ryan_lee.jpg" width="200"/><h3 class="fw-normal">Ryan Lee</h3></a><p style="color:#adb5bd">MiniMax</p></div></div></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="schedule"><h1>Schedule</h1></div>
-<br/>
-<div class="container text-center"><p class="lead">The J2A 2027 invited talks, presentation times, and session details will be announced soon.</p><p>Workshop dates: June 20–21, 2027 · Seattle, Washington (J2A exact day TBA)</p></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="accepted-papers">
-<h1>Accepted Papers</h1>
-</div>
-<br/>
-<div class="container"><p class="lead text-center">J2A 2027 paper submissions and accepted papers will be posted here once available.</p></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="organizers">
-<h1>Organizing Committee</h1>
-</div>
-<br/>
-<div class="container text-center">
-<div class="row row-cols-2 row-cols-md-3 g-4 justify-content-center organizer-row">
-<div class="col">
-<a href="https://xujuefei.com/">
-<img alt="Organizing committee portrait" class="rounded-circle" height="200" loading="lazy" src="edge_pics/felix.jpg" width="200"/><rect height="100%" width="100%"></rect>
-<h3 class="fw-normal">Felix Juefei-Xu</h3>
-</a>
-<p style="color:grey">Google DeepMind</p>
-</div>
-<div class="col">
-<a href="https://www.imdb.com/name/nm3148163/">
-<img alt="Organizing committee portrait" class="rounded-circle" height="200" loading="lazy" src="edge_pics/stephane_2.jpeg" width="200"/><rect height="100%" width="100%"></rect>
-<h3 class="fw-normal">Stephane Grabli</h3>
-</a>
-<p style="color:grey">Meta</p>
-</div>
-<div class="col">
-<a href="https://cliangyu.com/">
-<img alt="Organizing committee portrait" class="rounded-circle" height="200" loading="lazy" src="edge_pics/leon.jpeg" width="200"/><rect height="100%" width="100%"></rect>
-<h3 class="fw-normal">Leon Liangyu Chen</h3>
-</a>
-<p style="color:grey">Stanford</p>
-</div>
-</div>
-</div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="dates">
-<h1>Important Dates</h1>
-</div>
-<br/>
-<div class="container lead"><ul class="lead"><li><strong>J2A workshop:</strong> June 20 or 21, 2027, Seattle (exact session day and room TBA)</li><li><strong>Paper submission deadline:</strong> To be announced</li><li><strong>Author notification:</strong> To be announced</li><li><strong>Camera-ready deadline:</strong> To be announced</li></ul></div>
-<br/>
-<hr/>
-<br/>
-<div class="text-center" id="sponsor">
-<h1>Sponsor</h1>
-<div class="responsive-image mx-auto" style="margin-bottom: 1em;">
-</div>
-</div>
-<br/>
-<br/>
-<br/>
-<div class="container text-center">
-<h4>Please <a href="#contact">contact us</a> (see bottom of this page) if you are interested in sponsoring this workshop!</h4>
-</div>
-<br/>
-<footer class="py-5 text-center text-body-secondary bg-body-tertiary" id="contact"><p>Please contact <a href="mailto:juefei.xu@gmail.com">Felix Juefei Xu</a> if you have questions.</p><p>Website follows the original <a href="https://cvpr26-j2a.github.io/">J2A 2026 workshop template</a>.</p><p>CVPR 2027 J2A Workshop</p><p class="mb-0"><a href="#">Back to top</a></p></footer>
+<main>
+  <header class="hero pt-3">
+    <img class="banner" src="edge_pics/j2a_2027_logo.png" width="1672" height="941" alt="Journey to the Awards at CVPR 2027" fetchpriority="high">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center pb-3 mb-4 border-bottom">
+        <h1 class="fs-1 fw-bold text-center">The Second Workshop on <span class="j2a-violet">Journey to the Awards</span>: Generative AI for Movie-Grade Video Production (<span class="j2a-violet">J2A</span>)</h1>
+        <p class="meta h2">CVPR 2027, Seattle, Washington · June 20 or 21 (exact date TBA)</p>
+      </div>
+    </div>
+  </header>
+  <section id="overview" class="overview">
+    <div class="container reading">
+      <h2>Overview</h2>
+      <p class="lead">The <strong>Second Workshop on Journey to the Awards (J2A): Generative AI for Movie-Grade Video Production</strong> at CVPR 2027 explores the technical foundations for studio-caliber generative filmmaking. Building on our inaugural CVPR 2026 edition, J2A brings together researchers developing frontier video foundation models, native audio-video generation, long-form narrative consistency, creative controllability, cinematic editing, and production-ready multimedia AI. The workshop connects advances in generative model architectures, data, training, post-training, and evaluation with the practical challenges of movie-grade video production.</p>
+      <p class="lead site-note"><strong>J2A 2027 has been accepted at CVPR 2027.</strong> The workshop will take place in Seattle on <strong>June 20 or 21, 2027</strong>. The exact session date, room, and technical program will be announced.</p>
+      <p class="lead">Explore the <a href="https://cvpr26-j2a.github.io/" rel="noopener noreferrer" target="_blank">inaugural J2A 2026 workshop</a>.</p>
+      <p class="lead"><img class="social-logo" alt="X logo" src="edge_pics/x_logo.svg" width="20" height="20"> Follow <a href="https://x.com/felixudr" rel="noopener noreferrer" target="_blank">@felixudr</a> for announcements and updates.</p>
+    </div>
+  </section>
+
+  <section id="speakers">
+    <div class="container text-center">
+      <h2>Speakers</h2>
+      <p class="hint">Select a portrait for a short bio or a name for the speaker’s website.</p>
+      <div class="people speakers row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4 justify-content-center speakers-row">
+        <!-- Bio sources: https://blog.adobe.com/en/authors/john-yang -->
+        <article class="person col" id="person-john">
+          <button class="portrait" type="button" data-profile="john" aria-label="Read Jianchao (John) Yang’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/jianchao_yang.jpg" alt="Jianchao (John) Yang" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://www.linkedin.com/in/john-yang-80aa796/" target="_blank" rel="noopener noreferrer">Jianchao (John) Yang</a></h3>
+          <p>Adobe</p>
+          <p class="bio" hidden>Jianchao (John) Yang leads research and AI technology at Adobe. At ByteDance, he led the development of the Seedream image and Seedance video models. His teams also built technology behind the creative tools in CapCut and TikTok.</p>
+        </article>
+        <!-- Bio sources: https://developers.googleblog.com/introducing-veo-3-1-and-new-creative-capabilities-in-the-gemini-api/ -->
+        <article class="person col" id="person-luis">
+          <button class="portrait" type="button" data-profile="luis" aria-label="Read Luis Cobo’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/luis_cobo.jpg" alt="Luis Cobo" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://scholar.google.com/citations?hl=en&amp;user=CO5_QMwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Luis Cobo</a></h3>
+          <p>Google DeepMind</p>
+          <p class="bio" hidden>Luis Cobo works on generative video at Google DeepMind. He helped introduce Veo 3.1 in the Gemini API, including tools that let filmmakers use reference images to keep characters consistent across shots and specify the first and last frames of a scene.</p>
+        </article>
+        <!-- Bio sources: https://sand.ai/about-us/ | https://arxiv.org/abs/2505.13211 | https://github.com/SandAI-org/MAGI-2 -->
+        <article class="person col" id="person-yue">
+          <button class="portrait" type="button" data-profile="yue" aria-label="Read Yue Cao’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/yue_cao.jpg" alt="Yue Cao" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://yue-cao.me/" target="_blank" rel="noopener noreferrer">Yue Cao</a></h3>
+          <p>Sand AI</p>
+          <p class="bio" hidden>Yue Cao is the founder and CEO of Sand AI. He coauthored MAGI-1, a model that generates video one segment at a time, using previous segments to guide what happens next. His team also developed MAGI-2 for joint audio and video generation.</p>
+        </article>
+        <!-- Bio sources: https://alanspike.github.io/ | https://arxiv.org/abs/2402.14797 -->
+        <article class="person col" id="person-jian">
+          <button class="portrait" type="button" data-profile="jian" aria-label="Read Jian Ren’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/jian_ren.png" alt="Jian Ren" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://alanspike.github.io/" target="_blank" rel="noopener noreferrer">Jian Ren</a></h3>
+          <p>Netflix</p>
+          <p class="bio" hidden>Jian Ren leads Creative Tech Research at Netflix. He was the founding chief science officer of InterPositive, where he built a research team around AI tools for filmmakers. Earlier at Snap, he coauthored Snap Video, a transformer model for generating video from text.</p>
+        </article>
+        <!-- Bio sources: https://jimeiyang.github.io/ -->
+        <article class="person col" id="person-jimei">
+          <button class="portrait" type="button" data-profile="jimei" aria-label="Read Jimei Yang’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/jimei.jpg" alt="Jimei Yang" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://jimeiyang.github.io/" target="_blank" rel="noopener noreferrer">Jimei Yang</a></h3>
+          <p>Runway</p>
+          <p class="bio" hidden>Jimei Yang studies how creators can control video generation at Runway. His earlier work at Adobe includes real-time body animation from a webcam for Character Animator and Project On-the-Beat, a tool for editing dance videos to music.</p>
+        </article>
+        <!-- Bio sources: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/dear-upstairs-neighbors/ -->
+        <article class="person col" id="person-connie">
+          <button class="portrait" type="button" data-profile="connie" aria-label="Read Connie (Qin) He’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/connie_he.png" alt="Connie (Qin) He" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://www.conniehe7.com/" target="_blank" rel="noopener noreferrer">Connie (Qin) He</a></h3>
+          <p>Google DeepMind</p>
+          <p class="bio" hidden>Connie (Qin) He is an animation director and Pixar alum who directed and storyboarded the short film “Dear Upstairs Neighbors.” Working with Google DeepMind researchers, her team used video-to-video models to give rough animation a painterly look while preserving the animators’ motion and comic timing.</p>
+        </article>
+        <!-- Bio sources: https://elbayadm.github.io/ | https://ai.meta.com/research/publications/text-guided-semantic-image-encoder/ -->
+        <article class="person col" id="person-maha">
+          <button class="portrait" type="button" data-profile="maha" aria-label="Read Maha Elbayad’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/maha_elbayad.jpg" alt="Maha Elbayad" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://elbayadm.github.io/" target="_blank" rel="noopener noreferrer">Maha Elbayad</a></h3>
+          <p>Meta FAIR</p>
+          <p class="bio" hidden>Maha Elbayad is a research scientist at Meta FAIR. She worked on SeamlessM4T, a model that can translate spoken dialogue directly into speech in another language. She also coauthored research on image encoders that use a text query to focus on relevant visual details.</p>
+        </article>
+        <!-- Bio sources: https://ryanlee.fyi/ | https://www.sglang.io/summit/speakers -->
+        <article class="person col" id="person-ryan">
+          <button class="portrait" type="button" data-profile="ryan" aria-label="Read Ryan Lee’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/ryan_lee.jpg" alt="Ryan Lee" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://ryanlee.fyi/" target="_blank" rel="noopener noreferrer">Ryan Lee</a></h3>
+          <p>MiniMax</p>
+          <p class="bio" hidden>Ryan Lee leads developer relations and the technical ecosystem at MiniMax. His work focuses on open-weight foundation models and the cost of running them at scale. He has spoken about building multimodal systems with open weights and previously worked as a researcher at ByteDance and Tencent Music.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cfp">
+    <div class="container reading">
+      <h2>Call for Papers</h2>
+      <p class="lead">Topics include, but are not limited to:</p>
+      <div class="topics lead">
+        <details>
+          <summary><strong>Generative Video Modeling</strong> <span>Video models and temporal coherence</span></summary>
+          <ul>
+            <li>Movie-grade video generation with diffusion models, autoregressive models, and hybrids.</li>
+            <li>Long-form video generation with multi-scene temporal coherence and cinematic structure.</li>
+            <li>Multimodal prompting techniques for narrative-driven generation.</li>
+            <li>Large-scale datasets for cinematic video generation.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><strong>Generative AI in Pre-Production</strong> <span>Scripts, storyboards, and casting</span></summary>
+          <ul>
+            <li>Script-to-video generation.</li>
+            <li>AI-assisted storyboarding and shot planning.</li>
+            <li>AI-assisted casting and character design.</li>
+            <li>Multimodal LLMs for script writing and narrative coherence.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><strong>Generative AI in Production</strong> <span>Cinematography and scene control</span></summary>
+          <ul>
+            <li>Virtual cinematography ("previz") and camera control.</li>
+            <li>AI-driven directing and scene composition.</li>
+            <li>Multi-agent collaboration for scene orchestration (coordinated arrangement and control of all visual, auditory, and narrative elements within a scene).</li>
+            <li>Real-time feedback and (production-time) editing tools for movie creators.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><strong>Generative AI in Post-Production</strong> <span>Editing, trailers, and visual effects</span></summary>
+          <ul>
+            <li>AI-assisted (semi-)automatic trailer generation.</li>
+            <li>AI-powered editing and director's cuts.</li>
+            <li>AI-assisted VFX generation, digital intermediate processing, and content enhancement.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><strong>Evaluation and Quality Metrics</strong> <span>Cinematic quality and audience response</span></summary>
+          <ul>
+            <li>Benchmarking cinematic quality in AI-generated videos.</li>
+            <li>Subjective vs. objective evaluation in creative media.</li>
+            <li>Assessing narrative consistency and audience engagement.</li>
+          </ul>
+        </details>
+      </div>
+      <p class="lead site-note notice"><strong>Submission information</strong><br>Submission instructions, paper tracks, deadlines, and the OpenReview link will be announced. Please do not use the J2A 2026 submission portal for J2A 2027.</p>
+    </div>
+  </section>
+
+  <section id="schedule" class="text-center compact">
+    <div class="container">
+      <h2>Schedule</h2>
+      <p class="lead">The J2A 2027 invited talks, presentation times, and session details will be announced soon.</p>
+      <p>Workshop dates: June 20–21, 2027 · Seattle, Washington (J2A exact day TBA)</p>
+    </div>
+  </section>
+
+  <section id="organizers">
+    <div class="container text-center">
+      <h2>Organizing Committee</h2>
+      <p class="hint">Select a portrait for a short bio or a name for the organizer’s website.</p>
+      <div class="people organizers row row-cols-2 row-cols-md-3 g-4 justify-content-center organizer-row">
+        <!-- Bio sources: https://xujuefei.com/ | https://cvpr26-j2a.github.io/ -->
+        <article class="person col" id="person-felix">
+          <button class="portrait" type="button" data-profile="felix" aria-label="Read Felix Juefei-Xu’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/felix.jpg" alt="Felix Juefei-Xu" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://xujuefei.com/" target="_blank" rel="noopener noreferrer">Felix Juefei-Xu</a></h3>
+          <p>Google DeepMind</p>
+          <p class="bio" hidden>Felix Juefei-Xu is a research scientist on Gemini Omni at Google DeepMind. At Meta, he worked on personalized image and video generation, including Movie Gen and MoCha. He initiated and co-organized the first Journey to the Awards workshop at CVPR 2026.</p>
+        </article>
+        <!-- Bio sources: https://s2025.conference-schedule.org/presenter/?uid=330193 | https://zerply.com/sgrabli -->
+        <article class="person col" id="person-stephane">
+          <button class="portrait" type="button" data-profile="stephane" aria-label="Read Stephane Grabli’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/stephane_2.jpeg" alt="Stephane Grabli" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://www.imdb.com/name/nm3148163/" target="_blank" rel="noopener noreferrer">Stephane Grabli</a></h3>
+          <p>Meta</p>
+          <p class="bio" hidden>Stephane Grabli is a research scientist at Meta. He spent 14 years at Industrial Light &amp; Magic developing tools for rendering and facial performance capture. On “The Irishman,” he supervised facial capture using a system that recorded actors’ performances without markers on their faces.</p>
+        </article>
+        <!-- Bio sources: https://cliangyu.com/ -->
+        <article class="person col" id="person-leon">
+          <button class="portrait" type="button" data-profile="leon" aria-label="Read Leon Liangyu Chen’s bio" aria-haspopup="dialog">
+            <img src="edge_pics/leon.jpeg" alt="Leon Liangyu Chen" width="200" height="200" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://cliangyu.com/" target="_blank" rel="noopener noreferrer">Leon Liangyu Chen</a></h3>
+          <p>Stanford</p>
+          <p class="bio" hidden>Leon Liangyu Chen is a PhD candidate in computer science at Stanford. His research focuses on training data and evaluation for AI agents. At Meta, he studied how multimodal models can use extra computation at inference time to improve their answers. He co-organized the inaugural J2A workshop at CVPR 2026.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dates" class="compact">
+    <div class="container">
+      <h2>Important Dates</h2>
+      <ul class="lead">
+        <li><strong>J2A workshop:</strong> June 20 or 21, 2027, Seattle (exact session day and room TBA)</li>
+        <li><strong>Paper submission deadline:</strong> To be announced</li>
+        <li><strong>Author notification:</strong> To be announced</li>
+        <li><strong>Camera-ready deadline:</strong> To be announced</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="accepted-papers" class="text-center compact">
+    <div class="container">
+      <h2>Accepted Papers</h2>
+      <p class="lead">J2A 2027 paper submissions and accepted papers will be posted here once available.</p>
+    </div>
+  </section>
+
+  <section id="sponsor" class="text-center compact">
+    <div class="container">
+      <h2>Sponsor</h2>
+      <p class="h4">Please <a href="#contact">contact us</a> if you are interested in sponsoring this workshop!</p>
+    </div>
+  </section>
+</main>
+<footer class="py-5 text-center text-body-secondary bg-body-tertiary" id="contact">
+  <div class="container">
+    <p>Please contact <a href="mailto:juefei.xu@gmail.com">Felix Juefei Xu</a> if you have questions.</p>
+    <p>Website follows the original <a href="https://cvpr26-j2a.github.io/">J2A 2026 workshop template</a>.</p>
+    <p>CVPR 2027 J2A Workshop</p>
+    <p class="mb-0"><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+<dialog id="profile" aria-labelledby="profile-name" aria-describedby="profile-affiliation profile-bio">
+  <button type="button" class="dismiss" aria-label="Close biography" autofocus>×</button>
+  <div class="portrait" id="profile-photo"></div>
+  <h2 id="profile-name"></h2>
+  <p id="profile-affiliation"></p>
+  <p id="profile-bio"></p>
+  <a id="profile-site" target="_blank" rel="noopener noreferrer">Visit website</a>
+</dialog>
 <script src="bootstrap.bundle.min.js"></script>
+<script src="workshop.js"></script>
 </body>
 </html>

@@ -21,15 +21,16 @@
     "file": "yue_cao.jpg",
     "url": "https://yue-cao.me/assets/media/WechatIMG57.jpeg",
     "source": "https://yue-cao.me/",
-    "status": "speaker personal homepage image"
+    "status": "speaker personal homepage image, bundled locally",
+    "retrieved_from": "https://images.weserv.nl/?url=https%3A%2F%2Fyue-cao.me%2Fassets%2Fmedia%2FWechatIMG57.jpeg&w=640&h=640&fit=cover"
   },
   {
     "name": "Jian Ren",
     "slug": "jian_ren",
-    "file": "jian_ren.jpg",
+    "file": "jian_ren.png",
     "url": "https://snap-research.github.io/representations-for-creativity/figures/jian.png",
     "source": "https://snap-research.github.io/representations-for-creativity/",
-    "status": "Snap Research CVPR 2021 tutorial image"
+    "status": "Snap Research CVPR 2021 tutorial image, bundled locally"
   },
   {
     "name": "Jimei Yang",
@@ -42,10 +43,10 @@
   {
     "name": "Connie (Qin) He",
     "slug": "connie_he",
-    "file": "connie_he.jpg",
+    "file": "connie_he.png",
     "url": "https://d13jj08vfqimqg.cloudfront.net/uploads/image/gallery_image/29888/Connie.png",
     "source": "https://tribecafilm-production.herokuapp.com/films/dear-upstairs-neighbors-exploring-artist-driven-ai-assisted-expressionistic-animation-2026",
-    "status": "Tribeca film festival portrait"
+    "status": "Tribeca film festival portrait, bundled locally"
   },
   {
     "name": "Maha Elbayad",
@@ -53,7 +54,7 @@
     "file": "maha_elbayad.jpg",
     "url": "https://elbayadm.github.io/assets/img/profile_pic.jpg",
     "source": "https://elbayadm.github.io/",
-    "status": "speaker personal homepage image"
+    "status": "speaker personal homepage image, bundled locally"
   },
   {
     "name": "Ryan Lee",
